@@ -1,7 +1,7 @@
 ## Welcome 
 Welcome to the test wiki! ok!
 
-See this sub-page.
+See this [[Sub page]].
 
 ## List 
 1. 111
