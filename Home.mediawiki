@@ -1,6 +1,8 @@
 ## Welcome 
 Welcome to the test wiki! ok!
 
+See this sub-page.
+
 ## List 
 1. 111
 2. 222
